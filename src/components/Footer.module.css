@@ -1,0 +1,95 @@
+.footer {
+  background: var(--linen);
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 64px 24px;
+  padding-bottom: max(64px, calc(48px + env(safe-area-inset-bottom)));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ── Floating divider row ───── */
+.dividerRow {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.divHeart {
+  font-size: 20px;
+  display: inline-block;
+}
+
+/* ── Since line ─────────────── */
+.since {
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ── Big stat ───────────────── */
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 24px 48px;
+  box-shadow: 0 4px 20px var(--shadow);
+}
+
+.statNum {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(3rem, 14vw, 5.5rem);
+  color: var(--accent);
+  line-height: 1;
+  font-weight: 700;
+}
+
+.statLabel {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1rem, 4vw, 1.4rem);
+  color: var(--text);
+  font-style: italic;
+}
+
+.statSub {
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+/* ── Heart button ───────────── */
+.heartBtn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 16px 40px;
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(18px, 5vw, 22px);
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(123,79,46,0.35);
+  transition: box-shadow 0.2s;
+  /* make it easy to tap on mobile */
+  min-height: 54px;
+  min-width: 160px;
+}
+
+.heartBtn:active {
+  box-shadow: 0 2px 10px rgba(123,79,46,0.25);
+}
+
+/* ── Credit ─────────────────── */
+.credit {
+  font-family: 'Dancing Script', cursive;
+  font-size: 15px;
+  color: var(--border);
+  margin-top: 4px;
+}

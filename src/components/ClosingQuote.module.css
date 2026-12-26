@@ -1,0 +1,58 @@
+.section {
+  padding: 80px 24px 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(170deg, var(--bg-base) 40%, var(--linen) 100%);
+}
+
+.wrap {
+  text-align: center;
+  max-width: 600px;
+  position: relative;
+}
+
+.openMark,
+.closeMark {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(72px, 18vw, 120px);
+  color: var(--accent2);
+  opacity: 0.35;
+  line-height: 0.6;
+  display: block;
+  user-select: none;
+}
+
+.openMark { margin-bottom: -16px; }
+.closeMark { margin-top: -24px; }
+
+.quote {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 6vw, 2.8rem);
+  color: var(--text);
+  line-height: 1.4;
+  font-style: italic;
+  position: relative;
+  z-index: 1;
+  padding: 0 16px;
+}
+
+.hearts {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 24px;
+}
+
+.hearts span {
+  animation: float 3s ease-in-out infinite;
+}
+
+.hearts span:nth-child(2) { animation-delay: 0.4s; }
+.hearts span:nth-child(3) { animation-delay: 0.8s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0);    }
+  50%       { transform: translateY(-8px); }
+}

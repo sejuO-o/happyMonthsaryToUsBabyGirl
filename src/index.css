@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@500;600;700&display=swap');
+
+/* ── Colour tokens ─────────────────────────────── */
+:root {
+  --bg-base:   #F5EFE6;        /* warm brown-cream base */
+  --surface:   #FFFFFF;
+  --linen:     #EDE0D0;        /* deeper linen, brown-shifted */
+  --accent:    #7B4F2E;        /* rich warm brown — her fave */
+  --accent2:   #C49A72;        /* caramel / light brown */
+  --text:      #2E1F0F;        /* deep espresso brown */
+  --muted:     #7A6251;        /* warm taupe-brown */
+  --border:    #DDD0C0;        /* sand-brown */
+  --shadow:    rgba(46, 31, 15, 0.12);
+}
+
+/* ── Reset ─────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text);
+  font-family: 'Lato', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  /* prevents iOS tap highlight */
+  -webkit-tap-highlight-color: transparent;
+}
+
+img { display: block; max-width: 100%; }
+
+/* ── Scrollbar (desktop only) ───────────────────── */
+@media (pointer: fine) {
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--bg-base); }
+  ::-webkit-scrollbar-thumb { background: var(--accent2); border-radius: 999px; }
+}
