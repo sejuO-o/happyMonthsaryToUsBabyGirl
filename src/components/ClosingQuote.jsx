@@ -12,9 +12,12 @@ export default function ClosingQuote() {
         viewport={{ once: true, margin: "-60px" }}
         transition={{ duration: 0.9, ease: "easeOut" }}
       >
-        <span className={styles.openMark} aria-hidden="true">"</span>
-        <p className={styles.quote}>{closingQuote}</p>
-        <span className={styles.closeMark} aria-hidden="true">"</span>
+        <p className={styles.quote}>
+          <span className={styles.mark} aria-hidden="true">"</span>
+          {closingQuote}
+          <span className={styles.mark} aria-hidden="true">"</span>
+        </p>
+
         <div className={styles.hearts} aria-hidden="true">
           <span>🤍</span>
           <span>🌸</span>
